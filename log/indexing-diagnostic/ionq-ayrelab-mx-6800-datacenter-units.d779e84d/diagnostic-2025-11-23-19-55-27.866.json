@@ -1,0 +1,51 @@
+{
+  "appInfo" : {
+    "build" : "252.27397.133",
+    "buildDate" : "2025-11-01T05:02:00Z[UTC]",
+    "productCode" : "RR",
+    "generated" : "2025-11-23T10:55:27.8660544Z",
+    "os" : "Windows 11.0",
+    "runtime" : "JetBrains s.r.o. 21.0.8 21.0.8+1-b1038.73"
+  },
+  "runtimeInfo" : {
+    "maxMemory" : 2147483648,
+    "numberOfProcessors" : 16,
+    "maxNumberOfIndexingThreads" : 15,
+    "maxSizeOfFileForIntelliSense" : 2560000,
+    "maxSizeOfFileForContentLoading" : 20971520
+  },
+  "type" : "DumbIndexing",
+  "projectIndexingActivityHistory" : {
+    "projectName" : "ionq-ayrelab-mx-6800-datacenter-units",
+    "times" : {
+      "scanningIds" : [ ],
+      "contentLoadingVisibleTime" : 0,
+      "retrievingChangedDuringIndexingFilesTime" : 48900,
+      "separateApplyingIndexesVisibleTime" : 0,
+      "updatingStart" : "2025-11-23T10:55:27.8478487Z",
+      "updatingEnd" : "2025-11-23T10:55:27.8485279Z",
+      "totalWallTimeWithPauses" : 679200,
+      "wallTimeOnPause" : 0,
+      "isCancelled" : false,
+      "dumbModeStart" : "2025-11-23T10:55:27.8478487Z",
+      "dumbWallTimeWithPauses" : 679200,
+      "dumbWallTimeWithoutPauses" : 679200,
+      "totalWallTimeWithoutPauses" : 679200
+    },
+    "fileCount" : {
+      "numberOfChangedDuringIndexingFiles" : 0,
+      "numberOfFilesIndexedByInfrastructureExtensionsDuringIndexingStage" : 0,
+      "numberOfFilesIndexedWithLoadingContent" : 0,
+      "numberOfNothingToWriteFiles" : 0
+    },
+    "totalStatsPerFileType" : [ ],
+    "totalStatsPerBaseLanguage" : [ ],
+    "totalStatsPerIndexer" : [ ],
+    "statisticsOfChangedDuringIndexingFiles" : {
+      "numberOfFiles" : 0,
+      "retrievingTime" : 48900
+    },
+    "fileProviderStatistics" : [ ],
+    "visibleTimeToAllThreadTimeRatio" : 0.0
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "appInfo" : {
+    "build" : "252.27397.133",
+    "buildDate" : "2025-11-01T05:02:00Z[UTC]",
+    "productCode" : "RR",
+    "generated" : "2025-11-23T09:56:29.9819241Z",
+    "os" : "Windows 11.0",
+    "runtime" : "JetBrains s.r.o. 21.0.8 21.0.8+1-b1038.73"
+  },
+  "runtimeInfo" : {
+    "maxMemory" : 2147483648,
+    "numberOfProcessors" : 16,
+    "maxNumberOfIndexingThreads" : 15,
+    "maxSizeOfFileForIntelliSense" : 2560000,
+    "maxSizeOfFileForContentLoading" : 20971520
+  },
+  "type" : "Scanning",
+  "projectIndexingActivityHistory" : {
+    "projectName" : "ionq-forte-enterprise",
+    "times" : {
+      "scanningReason" : "Merged changes in: \"Custom kind roots from entity (extensions, empty)\" with changes in: \"Custom kind roots from entity (db, extensions, empty)\"",
+      "scanningType" : "PARTIAL",
+      "scanningId" : 5,
+      "creatingIteratorsTime" : 0,
+      "concurrentHandlingWallTimeWithoutPauses" : -4539800,
+      "concurrentHandlingWallTimeWithPauses" : 0,
+      "concurrentHandlingSumOfThreadTimesWithPauses" : 89095800,
+      "concurrentIterationAndScannersApplicationSumOfThreadTimesWithPauses" : 61387500,
+      "concurrentFileCheckSumOfThreadTimesWithPauses" : 27388000,
+      "delayedPushPropertiesStageTime" : 0,
+      "indexExtensionsTime" : 2700,
+      "dumbWallTimeWithPauses" : 0,
+      "dumbWallTimeWithoutPauses" : 0,
+      "updatingStart" : "2025-11-23T09:56:29.9220155Z",
+      "updatingEnd" : "2025-11-23T09:56:29.9803733Z",
+      "totalWallTimeWithPauses" : 58357800,
+      "wallTimeOnPause" : 4539800,
+      "isCancelled" : false,
+      "totalWallTimeWithoutPauses" : 53818000
+    },
+    "fileCount" : {
+      "numberOfFileProviders" : 2,
+      "numberOfScannedFiles" : 27,
+      "numberOfFilesIndexedByInfrastructureExtensionsDuringScan" : 0,
+      "numberOfFilesScheduledForIndexingAfterScan" : 1
+    },
+    "scanningStatistics" : [ {
+      "providerName" : "Custom kind roots from entity (extensions, empty)",
+      "numberOfScannedFiles" : 26,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 0,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "filesFullyIndexedByInfrastructureExtensions" : [ ],
+      "statusTime" : 1558600,
+      "totalOneThreadTimeWithPauses" : 45135100,
+      "iterationAndScannersApplicationTime" : 30675800,
+      "filesCheckTime" : 14295000,
+      "timeProcessingUpToDateFiles" : 0,
+      "timeUpdatingContentLessIndexes" : 0,
+      "timeIndexingWithoutContentViaInfrastructureExtension" : 0,
+      "roots" : [ ]
+    }, {
+      "providerName" : "Custom kind roots from entity (db, extensions, empty)",
+      "numberOfScannedFiles" : 1,
+      "numberOfSkippedFiles" : 1,
+      "numberOfFilesForIndexing" : 1,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "filesFullyIndexedByInfrastructureExtensions" : [ ],
+      "statusTime" : 315300,
+      "totalOneThreadTimeWithPauses" : 43960700,
+      "iterationAndScannersApplicationTime" : 30711700,
+      "filesCheckTime" : 13093000,
+      "timeProcessingUpToDateFiles" : 0,
+      "timeUpdatingContentLessIndexes" : 0,
+      "timeIndexingWithoutContentViaInfrastructureExtension" : 2700,
+      "roots" : [ ]
+    } ]
+  }
+}

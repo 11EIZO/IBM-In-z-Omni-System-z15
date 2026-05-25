@@ -1,0 +1,80 @@
+{
+  "appInfo" : {
+    "build" : "252.27397.133",
+    "buildDate" : "2025-11-01T05:02:00Z[UTC]",
+    "productCode" : "RR",
+    "generated" : "2025-11-23T09:52:11.1321114Z",
+    "os" : "Windows 11.0",
+    "runtime" : "JetBrains s.r.o. 21.0.8 21.0.8+1-b1038.73"
+  },
+  "runtimeInfo" : {
+    "maxMemory" : 2147483648,
+    "numberOfProcessors" : 16,
+    "maxNumberOfIndexingThreads" : 15,
+    "maxSizeOfFileForIntelliSense" : 2560000,
+    "maxSizeOfFileForContentLoading" : 20971520
+  },
+  "type" : "Scanning",
+  "projectIndexingActivityHistory" : {
+    "projectName" : "The Rainy-Colored Country Party SDKs",
+    "times" : {
+      "scanningReason" : "changes in: \"Custom kind roots from entity (extensions, empty)\", \"Custom kind roots from entity (sass_functions.scss, sass_color.scss, sass_list.scss, ..., empty)\"",
+      "scanningType" : "PARTIAL",
+      "scanningId" : 1,
+      "creatingIteratorsTime" : 0,
+      "concurrentHandlingWallTimeWithoutPauses" : 0,
+      "concurrentHandlingWallTimeWithPauses" : 0,
+      "concurrentHandlingSumOfThreadTimesWithPauses" : 97381900,
+      "concurrentIterationAndScannersApplicationSumOfThreadTimesWithPauses" : 183700,
+      "concurrentFileCheckSumOfThreadTimesWithPauses" : 96857100,
+      "delayedPushPropertiesStageTime" : 0,
+      "indexExtensionsTime" : 11000,
+      "dumbModeStart" : "2025-11-23T09:52:10.7135646Z",
+      "dumbWallTimeWithPauses" : 85603400,
+      "dumbWallTimeWithoutPauses" : 85603400,
+      "updatingStart" : "2025-11-23T09:52:10.712565Z",
+      "updatingEnd" : "2025-11-23T09:52:10.799168Z",
+      "totalWallTimeWithPauses" : 86603000,
+      "wallTimeOnPause" : 999600,
+      "isCancelled" : false,
+      "totalWallTimeWithoutPauses" : 85603400
+    },
+    "fileCount" : {
+      "numberOfFileProviders" : 2,
+      "numberOfScannedFiles" : 34,
+      "numberOfFilesIndexedByInfrastructureExtensionsDuringScan" : 0,
+      "numberOfFilesScheduledForIndexingAfterScan" : 34
+    },
+    "scanningStatistics" : [ {
+      "providerName" : "Custom kind roots from entity (extensions, empty)",
+      "numberOfScannedFiles" : 26,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 26,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "filesFullyIndexedByInfrastructureExtensions" : [ ],
+      "statusTime" : 72528300,
+      "totalOneThreadTimeWithPauses" : 75948600,
+      "iterationAndScannersApplicationTime" : 113100,
+      "filesCheckTime" : 75621700,
+      "timeProcessingUpToDateFiles" : 0,
+      "timeUpdatingContentLessIndexes" : 11555700,
+      "timeIndexingWithoutContentViaInfrastructureExtension" : 8100,
+      "roots" : [ ]
+    }, {
+      "providerName" : "Custom kind roots from entity (sass_functions.scss, sass_color.scss, sass_list.scss, ..., empty)",
+      "numberOfScannedFiles" : 8,
+      "numberOfSkippedFiles" : 0,
+      "numberOfFilesForIndexing" : 8,
+      "numberOfFilesFullyIndexedByInfrastructureExtensions" : 0,
+      "filesFullyIndexedByInfrastructureExtensions" : [ ],
+      "statusTime" : 20399500,
+      "totalOneThreadTimeWithPauses" : 21433300,
+      "iterationAndScannersApplicationTime" : 70600,
+      "filesCheckTime" : 21235400,
+      "timeProcessingUpToDateFiles" : 0,
+      "timeUpdatingContentLessIndexes" : 5182900,
+      "timeIndexingWithoutContentViaInfrastructureExtension" : 2900,
+      "roots" : [ ]
+    } ]
+  }
+}

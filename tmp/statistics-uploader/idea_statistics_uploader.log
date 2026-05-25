@@ -1,0 +1,37 @@
+28/12 05:22:29  INFO com.intellij.internal.statistic.uploader - Process started with '--ide-token C:\Users\aydua\AppData\Local\JetBrains\RustRover2025.2\token --recorders FUS;MP;ML --device-fus 25092514d33c485-2b11-4c0e-a846-1b2c39350768 --bucket-fus 206 --machine-fus c6366572639813800acd91032ec24ae7e4beb004017d049f3f76c7aa6885dc22 --id-revision-fus 0 --files-fus C:\Users\aydua\AppData\Local\JetBrains\RustRover2025.2\event-log-data\logs\FUS\11f5-41ba-b374-37dc263e714c-252.27397.133-release.log;C:\Users\aydua\AppData\Local\JetBrains\RustRover2025.2\event-log-data\logs\FUS\64bc-4923-8cb1-db2d89386c52-252.27397.133-release.log --escape-fus false --device-mp 250925160ed25c2-5275-432a-aadd-891225e136b4 --bucket-mp 134 --machine-mp 8370371b60862d1891a7ff7b0bf8f6522e1d4c99b2b268bf826e545191c9fae7 --id-revision-mp 0 --files-mp C:\Users\aydua\AppData\Local\JetBrains\RustRover2025.2\event-log-data\logs\MP\5350-4893-b6c1-93aab2e387c8-252.27397.133-release.log;C:\Users\aydua\AppData\Local\JetBrains\RustRover2025.2\event-log-data\logs\MP\6ac6-4e79-bdbf-12fcbcbce588-252.27397.133-release.log --escape-mp false --device-ml 25092514d33c485-2b11-4c0e-a846-1b2c39350768 --bucket-ml 206 --machine-ml c6366572639813800acd91032ec24ae7e4beb004017d049f3f76c7aa6885dc22 --id-revision-ml 0 --files-ml C:\Users\aydua\AppData\Local\JetBrains\RustRover2025.2\event-log-data\logs\ML\0466-4ca1-a7fa-6964c52569aa-252.27397.133-release.log;C:\Users\aydua\AppData\Local\JetBrains\RustRover2025.2\event-log-data\logs\ML\da68-4cb7-a068-2fbebb2f846e-252.27397.133-release.log --escape-ml false --regional-code not_set --product RR --product-version 2025.2.4.1 --baseline-version 252 --user-agent RustRover/252.27397.133 --extra-headers '
+28/12 05:22:29  INFO com.intellij.internal.statistic.uploader - Classpath:C:\Program Files\JetBrains\RustRover 2025.2.4.1\lib\util-8.jar;C:\Program Files\JetBrains\RustRover 2025.2.4.1\lib\annotations.jar;C:\Program Files\JetBrains\RustRover 2025.2.4.1\lib\lib-client.jar;C:\Program Files\JetBrains\RustRover 2025.2.4.1\lib\stats.jar
+28/12 05:22:29  INFO com.intellij.internal.statistic.uploader.events - 1766866949875 STARTED ALL
+28/12 05:22:29  INFO com.intellij.internal.statistic.uploader - IDE token file: C:\Users\aydua\AppData\Local\JetBrains\RustRover2025.2\token
+28/12 05:22:29  INFO com.intellij.internal.statistic.uploader - [FUS] Start uploading...
+28/12 05:22:29  INFO com.intellij.internal.statistic.uploader - [ML] Start uploading...
+28/12 05:22:29  INFO com.intellij.internal.statistic.uploader - [MP] Start uploading...
+28/12 05:22:29  INFO com.intellij.internal.statistic.uploader - [ML] {product:RR, productVersion:2025.2.4.1, userAgent:RustRover/252.27397.133(External), regionalCode: not_set, internal:false, isTestConfig:false, isTestSendEndpoint:false}
+28/12 05:22:29  INFO com.intellij.internal.statistic.uploader - [FUS] {product:RR, productVersion:2025.2.4.1, userAgent:RustRover/252.27397.133(External), regionalCode: not_set, internal:false, isTestConfig:false, isTestSendEndpoint:false}
+28/12 05:22:29  INFO com.intellij.internal.statistic.uploader - [MP] {product:RR, productVersion:2025.2.4.1, userAgent:RustRover/252.27397.133(External), regionalCode: not_set, internal:false, isTestConfig:false, isTestSendEndpoint:false}
+28/12 05:22:29  INFO com.intellij.internal.statistic.uploader - [FUS] {recorder:FUS, files:C:\Users\aydua\AppData\Local\JetBrains\RustRover2025.2\event-log-data\logs\FUS\11f5-41ba-b374-37dc263e714c-252.27397.133-release.log;C:\Users\aydua\AppData\Local\JetBrains\RustRover2025.2\event-log-data\logs\FUS\64bc-4923-8cb1-db2d89386c52-252.27397.133-release.log}
+28/12 05:22:29  INFO com.intellij.internal.statistic.uploader - [ML] {recorder:ML, files:C:\Users\aydua\AppData\Local\JetBrains\RustRover2025.2\event-log-data\logs\ML\0466-4ca1-a7fa-6964c52569aa-252.27397.133-release.log;C:\Users\aydua\AppData\Local\JetBrains\RustRover2025.2\event-log-data\logs\ML\da68-4cb7-a068-2fbebb2f846e-252.27397.133-release.log}
+28/12 05:22:29  INFO com.intellij.internal.statistic.uploader - [MP] {recorder:MP, files:C:\Users\aydua\AppData\Local\JetBrains\RustRover2025.2\event-log-data\logs\MP\5350-4893-b6c1-93aab2e387c8-252.27397.133-release.log;C:\Users\aydua\AppData\Local\JetBrains\RustRover2025.2\event-log-data\logs\MP\6ac6-4e79-bdbf-12fcbcbce588-252.27397.133-release.log}
+28/12 05:22:32  INFO com.intellij.internal.statistic.uploader - [MP] {device:250925160ed25c2-5275-432a-aadd-891225e136b4, bucket:134}
+28/12 05:22:32  INFO com.intellij.internal.statistic.uploader - [ML] {device:25092514d33c485-2b11-4c0e-a846-1b2c39350768, bucket:206}
+28/12 05:22:32  INFO com.intellij.internal.statistic.uploader - [FUS] {device:25092514d33c485-2b11-4c0e-a846-1b2c39350768, bucket:206}
+28/12 05:22:45  INFO com.intellij.internal.statistic.uploader - java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+28/12 05:22:45  INFO com.intellij.internal.statistic.uploader - java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+28/12 05:22:45  INFO com.intellij.internal.statistic.uploader - java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+28/12 05:22:45  INFO com.intellij.internal.statistic.uploader.events - 1766866965130 ERROR FUS java.net.http.HttpConnectTimeoutException
+28/12 05:22:45  INFO com.intellij.internal.statistic.uploader.events - 1766866965130 ERROR ML java.net.http.HttpConnectTimeoutException
+28/12 05:22:45  INFO com.intellij.internal.statistic.uploader.events - 1766866965129 ERROR MP java.net.http.HttpConnectTimeoutException
+28/12 05:22:45  INFO com.intellij.internal.statistic.uploader - Statistics. Configuration url: https://resources.jetbrains.com/storage/fus/config/v4/MP/RR.json
+28/12 05:22:45  INFO com.intellij.internal.statistic.uploader - Statistics. Configuration url: https://resources.jetbrains.com/storage/fus/config/v4/ML/RR.json
+28/12 05:22:45  INFO com.intellij.internal.statistic.uploader - Statistics. Configuration url: https://resources.jetbrains.com/storage/fus/config/v4/FUS/RR.json
+28/12 05:22:45  INFO com.intellij.internal.statistic.uploader - Statistics. Configuration is reachable: null
+28/12 05:22:45  INFO com.intellij.internal.statistic.uploader - Statistics. Configuration is reachable: null
+28/12 05:22:45  INFO com.intellij.internal.statistic.uploader - Statistics. Configuration is reachable: null
+28/12 05:22:45  INFO com.intellij.internal.statistic.uploader.events - 1766866965137 FINISHED MP ERROR_IN_CONFIG
+28/12 05:22:45  INFO com.intellij.internal.statistic.uploader.events - 1766866965137 FINISHED ML ERROR_IN_CONFIG
+28/12 05:22:45  INFO com.intellij.internal.statistic.uploader.events - 1766866965137 FINISHED FUS ERROR_IN_CONFIG
+28/12 05:22:45 FINER com.intellij.internal.statistic.uploader - [MP] Uploading finished with ERROR_IN_CONFIG
+28/12 05:22:45 FINER com.intellij.internal.statistic.uploader - [ML] Uploading finished with ERROR_IN_CONFIG
+28/12 05:22:45 FINER com.intellij.internal.statistic.uploader - [FUS] Uploading finished with ERROR_IN_CONFIG
+28/12 05:22:45 FINER com.intellij.internal.statistic.uploader - [MP] ERROR: settings server is unreachable
+28/12 05:22:45 FINER com.intellij.internal.statistic.uploader - [ML] ERROR: settings server is unreachable
+28/12 05:22:45 FINER com.intellij.internal.statistic.uploader - [FUS] ERROR: settings server is unreachable

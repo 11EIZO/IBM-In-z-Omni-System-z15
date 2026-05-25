@@ -1,0 +1,6 @@
+============= 2025-11-23 09:52:03.190204900 UTC
+    0 [info ] args: ["C:\\Program Files\\JetBrains\\RustRover 2025.2.4.1\\bin\\restarter.exe", "16800", "1", "C:\\Program Files\\JetBrains\\RustRover 2025.2.4.1\\bin\\rustrover64.exe"]
+    1 [info ] CWD: Ok("C:\\Users\\aydua")
+    1 [info ] waiting for 16800
+  744 [info ] spawning: ["C:\\Program Files\\JetBrains\\RustRover 2025.2.4.1\\bin\\rustrover64.exe"]
+  750 [info ] pid=17260
